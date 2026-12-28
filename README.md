@@ -4,6 +4,19 @@ Aplikasi web untuk rekaman AudioMoth (PAR001–PAR024): menyaring rekaman dengan
 tervalidasi, mendeteksi aktivitas di pita katak 2,4–3,8 kHz, lalu mengenali suara katak dengan
 **embedding Google Perch v2 + klasifier kecil yang dilatih dari label Anda sendiri**.
 
+## Foto katak Papua
+Foto ilustrasi dari Wikimedia Commons; lisensi foto terpisah dari lisensi kode.
+
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/d/d9/Frog_Calling.jpg" alt="Katak memanggil di Gunung Cyclops, Jayapura" width="350">
+
+Katak memanggil di Gunung Cyclops, Jayapura. Foto: [Ady Kristanto](https://commons.wikimedia.org/wiki/File:Frog_Calling.jpg), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/); tanpa perubahan.
+
+<img src="https://upload.wikimedia.org/wikipedia/commons/f/ff/Sandyrana_multicolor_-_Zara_-_624319879.jpeg" alt="Sandyrana multicolor di Papua Barat" width="350">
+
+Sandyrana multicolor di Papua Barat. Foto: [Zara](https://commons.wikimedia.org/wiki/File:Sandyrana_multicolor_-_Zara_-_624319879.jpeg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); tanpa perubahan.
+
+
 ## Navigasi
 
 [Alur kerja](#alur-kerja) · [Analisis gaya Arbimon](#analisis-gaya-arbimon) · [Menjalankan di komputer sendiri](#menjalankan-di-komputer-sendiri-macwindowslinux) · [Pemrosesan batch](#memproses-seluruh-hardisk-batch) · [Struktur](#struktur) · [Lisensi MIT](LICENSE)

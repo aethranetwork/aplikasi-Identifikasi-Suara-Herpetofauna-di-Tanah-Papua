@@ -4,6 +4,10 @@ Aplikasi web untuk rekaman AudioMoth (PAR001–PAR024): menyaring rekaman dengan
 tervalidasi, mendeteksi aktivitas di pita katak 2,4–3,8 kHz, lalu mengenali suara katak dengan
 **embedding Google Perch v2 + klasifier kecil yang dilatih dari label Anda sendiri**.
 
+## Navigasi
+
+[Alur kerja](#alur-kerja) · [Analisis gaya Arbimon](#analisis-gaya-arbimon) · [Menjalankan di komputer sendiri](#menjalankan-di-komputer-sendiri-macwindowslinux) · [Pemrosesan batch](#memproses-seluruh-hardisk-batch) · [Struktur](#struktur) · [Lisensi MIT](LICENSE)
+
 ## Kenapa Perch + klasifier sendiri?
 
 - Perch v2 (Google DeepMind) dilatih pada burung, katak, serangga dan mamalia; embedding 1.536

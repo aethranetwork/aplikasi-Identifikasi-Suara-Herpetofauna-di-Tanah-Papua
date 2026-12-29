@@ -127,8 +127,10 @@ Jangan jalankan dua proses batch sekaligus pada folder keluaran yang sama.
 
 Uji: `pip install pytest && pytest`.
 
+Rekaman contoh sintetis hanya meniru profil gangguan PAR001 dan pulsa ~2.940 Hz; bukan suara katak asli.
+
 ## Rencana penyimpanan di VPS
 
 Proyek membutuhkan VPS untuk menyimpan data aplikasi, termasuk rekaman, label, model, dan hasil analisis. Saat ini data aplikasi masih tersimpan secara lokal. Penggunaan VPS masih dalam rencana dan belum dikonfigurasi; kapasitas dan pengaturan penyimpanan akan ditentukan sesuai kebutuhan dan VPS yang tersedia.
 
-Rekaman contoh sintetis hanya meniru profil gangguan PAR001 dan pulsa ~2.940 Hz; bukan suara katak asli.
+
